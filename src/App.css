@@ -1,0 +1,180 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 12px 25px;
+}
+
+.header {
+  width: 100%;
+  text-align: center;
+  border-bottom: 1px solid #3a3a3c;
+  margin-bottom: 25px;
+  padding-bottom: 12px;
+}
+
+.header h1 {
+  font-size: 36px;
+  letter-spacing: 5px;
+  margin: 5px 0;
+}
+
+.header p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+}
+
+.tile {
+  width: 57px;
+  height: 57px;
+  border: 2px solid #3a3a3c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.correct {
+  background: #538d4e !important;
+  border-color: #538d4e !important;
+  color: white;
+}
+
+.present {
+  background: #b59f3b !important;
+  border-color: #b59f3b !important;
+  color: white;
+}
+
+.absent {
+  background: #3a3a3c !important;
+  border-color: #3a3a3c !important;
+  color: white;
+}
+
+.keyboard {
+  width: min(100%, 500px);
+  margin-top: 15px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.key {
+  height: 53px;
+  min-width: 30px;
+  flex: 1;
+  max-width: 43px;
+  border: none;
+  border-radius: 4px;
+  background: #818384;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.key:hover {
+  filter: brightness(1.15);
+}
+
+.wide-key {
+  max-width: 65px;
+  font-size: 11px;
+}
+
+.message {
+  min-height: 20px;
+  color: #f2c94c;
+  font-size: 14px;
+  text-align: center;
+}
+
+.new-game-button,
+.restart-button {
+  border: none;
+  background: #538d4e;
+  color: white;
+  border-radius: 5px;
+  padding: 12px 22px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+.modal {
+  background: #252526;
+  border: 1px solid #555;
+  border-radius: 10px;
+  text-align: center;
+  padding: 30px 25px;
+  max-width: 350px;
+  width: 100%;
+}
+
+.modal h2 {
+  color: #6aaa64;
+}
+
+.modal p {
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 35px;
+  color: #777;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 400px) {
+  .tile {
+    width: 48px;
+    height: 48px;
+    font-size: 23px;
+  }
+
+  .key {
+    height: 46px;
+    min-width: 24px;
+    font-size: 12px;
+  }
+
+  .wide-key {
+    font-size: 9px;
+  }
+
+  .keyboard-row {
+    gap: 3px;
+  }
+}
